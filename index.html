@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lushme Connect | Privacy Policy & Terms of Use</title>
+    <style>
+      :root {
+        --paper: #f4efe6;
+        --paper-strong: #fffaf1;
+        --ink: #13252f;
+        --ink-soft: #4d5d66;
+        --accent: #cb6b4f;
+        --accent-deep: #8f3d27;
+        --line: rgba(19, 37, 47, 0.12);
+        --card: rgba(255, 250, 241, 0.76);
+        --shadow: 0 24px 70px rgba(19, 37, 47, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "Segoe UI", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(203, 107, 79, 0.28), transparent 34%),
+          radial-gradient(circle at top right, rgba(19, 37, 47, 0.14), transparent 26%),
+          linear-gradient(180deg, #efe2d4 0%, #f4efe6 42%, #f8f4ed 100%);
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .shell {
+        width: min(1160px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 28px 0 64px;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: 28px;
+        border: 1px solid rgba(255, 255, 255, 0.55);
+        border-radius: 28px;
+        background:
+          linear-gradient(135deg, rgba(255, 250, 241, 0.9), rgba(255, 250, 241, 0.55)),
+          rgba(255, 255, 255, 0.4);
+        box-shadow: var(--shadow);
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -80px -90px auto;
+        width: 260px;
+        height: 260px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(203, 107, 79, 0.26), transparent 64%);
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(19, 37, 47, 0.06);
+        color: var(--ink-soft);
+        font-size: 13px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+        font-weight: 700;
+        line-height: 1.05;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin-top: 20px;
+        font-size: clamp(40px, 7vw, 78px);
+        letter-spacing: -0.04em;
+      }
+
+      .lead {
+        max-width: 720px;
+        margin: 18px 0 0;
+        color: var(--ink-soft);
+        font-size: 18px;
+        line-height: 1.7;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 26px;
+      }
+
+      .pill {
+        padding: 11px 14px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.5);
+        font-size: 14px;
+        color: var(--ink-soft);
+      }
+
+      .quick-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .quick-nav a {
+        text-decoration: none;
+        padding: 12px 18px;
+        border-radius: 14px;
+        background: var(--ink);
+        color: var(--paper-strong);
+        font-weight: 600;
+      }
+
+      .quick-nav a.alt {
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid var(--line);
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 24px;
+        margin-top: 24px;
+      }
+
+      aside {
+        position: sticky;
+        top: 20px;
+        align-self: start;
+        padding: 20px;
+        border-radius: 24px;
+        background: rgba(255, 250, 241, 0.72);
+        border: 1px solid rgba(19, 37, 47, 0.08);
+        box-shadow: var(--shadow);
+      }
+
+      aside h2 {
+        font-size: 28px;
+      }
+
+      aside p {
+        margin: 14px 0 0;
+        color: var(--ink-soft);
+        line-height: 1.65;
+      }
+
+      .toc {
+        margin: 22px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .toc li + li {
+        margin-top: 10px;
+      }
+
+      .toc a {
+        display: block;
+        padding: 11px 12px;
+        border-radius: 14px;
+        text-decoration: none;
+        color: var(--ink);
+        background: rgba(19, 37, 47, 0.04);
+      }
+
+      main {
+        display: grid;
+        gap: 24px;
+      }
+
+      .card {
+        padding: 28px;
+        border-radius: 28px;
+        background: var(--card);
+        border: 1px solid rgba(19, 37, 47, 0.08);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(10px);
+      }
+
+      .card h2 {
+        font-size: clamp(30px, 5vw, 44px);
+        letter-spacing: -0.03em;
+      }
+
+      .card > p {
+        margin: 14px 0 0;
+        color: var(--ink-soft);
+        line-height: 1.75;
+      }
+
+      .section {
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+        margin-top: 24px;
+      }
+
+      .section:first-of-type {
+        border-top: 0;
+        padding-top: 0;
+        margin-top: 28px;
+      }
+
+      .section h3 {
+        font-size: 25px;
+      }
+
+      .section p {
+        margin: 12px 0 0;
+        color: var(--ink-soft);
+        line-height: 1.8;
+      }
+
+      .section ul {
+        margin: 14px 0 0;
+        padding-left: 20px;
+        color: var(--ink-soft);
+        line-height: 1.8;
+      }
+
+      .section li + li {
+        margin-top: 8px;
+      }
+
+      .callout {
+        margin-top: 18px;
+        padding: 16px 18px;
+        border-left: 4px solid var(--accent);
+        border-radius: 16px;
+        background: rgba(203, 107, 79, 0.08);
+        color: var(--ink);
+      }
+
+      footer {
+        margin-top: 24px;
+        padding: 20px 22px 0;
+        color: var(--ink-soft);
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      @media (max-width: 920px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        aside {
+          position: static;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          width: min(100% - 20px, 1160px);
+          padding-top: 12px;
+          padding-bottom: 36px;
+        }
+
+        .hero,
+        .card,
+        aside {
+          padding: 22px;
+          border-radius: 22px;
+        }
+
+        .lead {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <section class="hero">
+        <div class="eyebrow">Lushme Connect • Legal Center</div>
+        <h1>Privacy Policy and Terms of Use</h1>
+        <p class="lead">
+          This page explains how Lushme Connect collects, uses, stores, and protects
+          personal data and the rules that apply when using our AI-powered
+          professional matching and analysis service.
+        </p>
+        <div class="hero-meta">
+          <div class="pill">Last updated: March 17, 2026</div>
+          <div class="pill">Single-file deployment ready</div>
+          <div class="pill">Applies to web, mobile, and in-app experiences</div>
+        </div>
+        <nav class="quick-nav" aria-label="Quick navigation">
+          <a href="#privacy-policy">Privacy Policy</a>
+          <a class="alt" href="#terms-of-use">Terms of Use</a>
+        </nav>
+      </section>
+
+      <div class="layout">
+        <aside>
+          <h2>Scope</h2>
+          <p>
+            Lushme Connect is an AI-assisted platform that analyzes profile data,
+            preferences, and platform activity to match professionals with relevant
+            people, opportunities, and connections.
+          </p>
+          <ul class="toc">
+            <li><a href="#privacy-policy">Privacy Policy</a></li>
+            <li><a href="#privacy-data">Data We Collect</a></li>
+            <li><a href="#privacy-usage">How We Use Data</a></li>
+            <li><a href="#privacy-sharing">How We Share Data</a></li>
+            <li><a href="#privacy-rights">Your Rights</a></li>
+            <li><a href="#terms-of-use">Terms of Use</a></li>
+            <li><a href="#terms-acceptable-use">Acceptable Use</a></li>
+            <li><a href="#terms-ai">AI Limitations</a></li>
+            <li><a href="#terms-liability">Liability</a></li>
+          </ul>
+        </aside>
+
+        <main>
+          <article class="card" id="privacy-policy">
+            <h2>Privacy Policy</h2>
+            <p>
+              By using Lushme Connect, you acknowledge that we process certain
+              information to operate the service, improve matching quality, keep the
+              platform secure, and communicate with you.
+            </p>
+
+            <section class="section" id="privacy-data">
+              <h3>1. Data We Collect</h3>
+              <p>We may collect the following categories of data:</p>
+              <ul>
+                <li>
+                  Account and profile information, such as your name, email address,
+                  phone number, profession, sector, expertise areas, biography, city,
+                  company details, profile photo, and networking preferences.
+                </li>
+                <li>
+                  Matching and preference data, such as your goals, interests, ideal
+                  professional connections, interaction history, saved profiles, and
+                  feedback you provide about match quality.
+                </li>
+                <li>
+                  Content you submit, such as profile descriptions, notes, files,
+                  messages, support requests, and any information you choose to share
+                  through the platform.
+                </li>
+                <li>
+                  Device and technical data, such as browser type, IP address,
+                  device identifiers, operating system, language, timestamps, crash
+                  diagnostics, and app usage analytics.
+                </li>
+                <li>
+                  AI analysis inputs and outputs generated from the information you
+                  submit or actions you take within the platform.
+                </li>
+              </ul>
+            </section>
+
+            <section class="section" id="privacy-usage">
+              <h3>2. How We Use Data</h3>
+              <p>We use your information to:</p>
+              <ul>
+                <li>Create and manage your account and profile.</li>
+                <li>Analyze your preferences and activity to generate AI-assisted professional matches and recommendations.</li>
+                <li>Improve platform performance, personalization, product features, and safety systems.</li>
+                <li>Detect fraud, abuse, security incidents, and violations of our Terms of Use.</li>
+                <li>Respond to support requests, operational notices, and legal obligations.</li>
+                <li>Measure engagement, monitor service quality, and troubleshoot technical issues.</li>
+              </ul>
+              <div class="callout">
+                AI outputs are probabilistic. They are designed to support discovery and
+                decision-making, not to guarantee compatibility, trustworthiness,
+                commercial success, or professional outcomes.
+              </div>
+            </section>
+
+            <section class="section" id="privacy-sharing">
+              <h3>3. How We Share Data</h3>
+              <p>We may share information in the following cases:</p>
+              <ul>
+                <li>With service providers that support hosting, analytics, customer support, communication infrastructure, and AI tooling.</li>
+                <li>With other users to the extent your profile, activity, or interaction settings make information visible within the platform.</li>
+                <li>When required by law, regulation, court order, government request, or to protect rights, safety, or the integrity of the service.</li>
+                <li>As part of a merger, acquisition, financing, restructuring, or asset transfer, subject to applicable legal requirements.</li>
+              </ul>
+              <p>
+                We do not sell your personal data for cash consideration. If our data
+                practices change materially, we will update this page before the new
+                practice takes effect.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>4. Data Retention and Security</h3>
+              <p>
+                We retain data for as long as reasonably necessary to provide the
+                service, maintain business records, resolve disputes, prevent abuse,
+                and comply with legal obligations. We use administrative, technical,
+                and organizational safeguards designed to protect data against
+                unauthorized access, misuse, alteration, or disclosure. No method of
+                storage or transmission is completely secure, so we cannot guarantee
+                absolute security.
+              </p>
+            </section>
+
+            <section class="section" id="privacy-rights">
+              <h3>5. Your Rights and Choices</h3>
+              <p>Subject to applicable law, you may have the right to:</p>
+              <ul>
+                <li>Access, correct, update, or delete your personal data.</li>
+                <li>Object to or restrict certain processing activities.</li>
+                <li>Withdraw consent where processing is based on consent.</li>
+                <li>Request a copy of certain data in a portable format.</li>
+                <li>Close your account and stop using the service at any time.</li>
+              </ul>
+              <p>
+                You may exercise these rights through your account settings where
+                available or by contacting us through the in-app support channel.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>6. Children and Age Restrictions</h3>
+              <p>
+                Lushme Connect is intended for adults and professionals. The service
+                is not directed to children under 18, and you may not use the
+                platform if you are under 18 years old.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>7. International Data Transfers</h3>
+              <p>
+                Your data may be processed in countries other than the one where you
+                live. When we transfer data internationally, we take reasonable steps
+                to apply appropriate contractual, technical, or organizational
+                protections required by applicable law.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>8. Changes to This Policy</h3>
+              <p>
+                We may update this Privacy Policy from time to time. The updated
+                version becomes effective when posted on this page with a revised
+                "Last updated" date.
+              </p>
+            </section>
+          </article>
+
+          <article class="card" id="terms-of-use">
+            <h2>Terms of Use</h2>
+            <p>
+              These Terms of Use govern your access to and use of Lushme Connect. By
+              accessing or using the service, you agree to these terms.
+            </p>
+
+            <section class="section">
+              <h3>1. Eligibility and Account Responsibility</h3>
+              <p>
+                You must be at least 18 years old and legally able to enter into a
+                binding agreement to use the service. You are responsible for
+                maintaining the confidentiality of your login credentials and for all
+                activity that occurs under your account.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>2. Service Description</h3>
+              <p>
+                Lushme Connect provides AI-assisted professional discovery, profile
+                analysis, and matching features. We may add, remove, suspend, or
+                modify features at any time in order to improve the service, address
+                operational needs, or comply with legal requirements.
+              </p>
+            </section>
+
+            <section class="section" id="terms-acceptable-use">
+              <h3>3. Acceptable Use</h3>
+              <p>You agree not to:</p>
+              <ul>
+                <li>Provide false, misleading, deceptive, infringing, or unlawful content.</li>
+                <li>Use the platform to harass, discriminate against, spam, scrape, stalk, or exploit other users.</li>
+                <li>Upload malicious code, interfere with the platform, probe security, or attempt unauthorized access.</li>
+                <li>Use the service to build competing datasets, reverse engineer confidential platform features, or automate abusive behavior.</li>
+                <li>Rely on the platform for emergency, safety-critical, legal, medical, or financial decisions.</li>
+              </ul>
+            </section>
+
+            <section class="section" id="terms-ai">
+              <h3>4. AI Features and Limitations</h3>
+              <p>
+                Our AI tools may analyze user-provided content, profile signals, and
+                behavioral patterns to create recommendations or insights. These
+                outputs may be incomplete, inaccurate, biased, delayed, or unsuitable
+                for your specific situation. You are solely responsible for evaluating
+                any connection, opportunity, recommendation, or decision that results
+                from your use of the service.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>5. User Content</h3>
+              <p>
+                You retain ownership of content you submit, but you grant Lushme
+                Connect a worldwide, non-exclusive, royalty-free license to host,
+                store, reproduce, modify, analyze, and display that content as needed
+                to operate, secure, improve, and promote the service.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>6. Intellectual Property</h3>
+              <p>
+                The service, including its software, branding, layout, text,
+                analytics, and generated materials, is protected by intellectual
+                property and other applicable laws. Except as expressly permitted in
+                writing, you may not copy, distribute, modify, license, sell, or
+                create derivative works from the service.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>7. Suspension and Termination</h3>
+              <p>
+                We may suspend or terminate access to the service if we reasonably
+                believe you violated these Terms, created legal or security risk, or
+                harmed other users, the platform, or our partners.
+              </p>
+            </section>
+
+            <section class="section" id="terms-liability">
+              <h3>8. Disclaimers and Limitation of Liability</h3>
+              <p>
+                The service is provided on an "as is" and "as available" basis to the
+                fullest extent permitted by law. We do not guarantee uninterrupted
+                availability, perfect accuracy, or successful outcomes from any
+                professional match, introduction, or recommendation.
+              </p>
+              <p>
+                To the maximum extent permitted by applicable law, Lushme Connect and
+                its operators will not be liable for indirect, incidental, special,
+                consequential, exemplary, or punitive damages, or for lost profits,
+                lost opportunities, lost data, reputational harm, or business
+                interruption arising from or related to the service.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>9. Indemnity</h3>
+              <p>
+                You agree to defend, indemnify, and hold harmless Lushme Connect and
+                its operators from claims, damages, liabilities, costs, and expenses
+                arising out of your content, your conduct, your interactions with
+                other users, or your breach of these Terms.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>10. Governing Law</h3>
+              <p>
+                Unless mandatory law requires otherwise, these Terms are governed by
+                and interpreted under the laws of the Republic of Turkey, without
+                regard to conflict of law principles.
+              </p>
+            </section>
+
+            <section class="section">
+              <h3>11. Changes to These Terms</h3>
+              <p>
+                We may update these Terms of Use from time to time. Continued use of
+                the service after an updated version is posted means you accept the
+                revised terms.
+              </p>
+            </section>
+          </article>
+        </main>
+      </div>
+
+      <footer>
+        This page is a deployable legal template for Lushme Connect. Before public
+        launch, you should add your formal company name, support email, and any
+        jurisdiction-specific disclosures required by your lawyer or compliance
+        advisor.
+      </footer>
+    </div>
+  </body>
+</html>
